@@ -2,7 +2,7 @@ name: Build and Deploy to VPS
 
 on:
   push:
-    branches: [main]
+    branches: [mabhjin]
   workflow_dispatch:
 
 permissions:

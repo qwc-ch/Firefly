@@ -757,6 +757,16 @@ export const friendsConfig: FriendLink[] = [
 		weight: 36,
 		enabled: true,
 	},
+	{
+		title: "vemiyの小站",
+		imgurl: "https://www.vemiy.com/assets/images/avatar.webp",
+		desc: "One more day.",
+		siteurl: "https://www.vemiy.com",
+		rss: "https://www.vemiy.com/atom.xml",
+		tags: ["Blog"],
+		weight: 35,
+		enabled: true,
+	},
 ];
 
 // 获取启用的友链并进行排序
