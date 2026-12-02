@@ -49,8 +49,8 @@
     "@iconify/svelte": "^5.2.3",
     "@iconify/types": "^2.0.0",
     "@iconify/utils": "^3.1.7",
-"@mermanjs/node": "0.10.0",
-    "@mermanjs/web": "0.10.0",
+"@mermanjs/node": "0.11.0",
+    "@mermanjs/web": "0.11.0",
     "@napi-rs/wasm-runtime": "^1.2.6",
     "@swup/astro": "^1.8.0",
     "@tailwindcss/typography": "^0.5.20",
@@ -73,7 +73,7 @@
     "katex": "^0.19.1",
     "l2d-widget": "^0.1.1",
 "lucide-svelte": "^0.468.0",
-    "marked": "^18.2.1",
+    "marked": "^18.3.0",
     "mdast-util-to-string": "^4.0.0",
     "pagefind": "^1.6.0",
     "pako": "^3.0.2",
@@ -99,7 +99,7 @@
     "twikoo": "1.7.14",
     "typescript": "^6.0.3",
     "unist-util-visit": "^5.2.0",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.0"
   },
   "devDependencies": {
     "@astrojs/ts-plugin": "^1.11.0",
