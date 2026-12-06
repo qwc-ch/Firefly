@@ -278,10 +278,10 @@ export const siteConfig: SiteConfig = {
 		// static 模式在构建时获取数据并静态渲染，部署后数据不更新
 		// dynamic 模式在浏览器中实时请求 API，始终显示最新数据
 		mode: "static",
-		// Bangumi API 地址
-		apiUrl: "https://api.bangumi.pro",
+		// Bangumi API 地址（api.bangumi.pro 已失效，改用社区镜像）
+		apiUrl: "https://api.bgm.lat",
 		// 详情页地址
-		subjectBaseUrl: "https://api.bangumi.pro/subject/",
+		subjectBaseUrl: "https://bgm.lat/subject/",
 		// 条目类型排序，数组中的类型将按顺序优先展示
 		// 可选值: "anime" | "book" | "music" | "game" | "real" (暂不支持"real"类型)
 		// 未列出的类型将按默认顺序排在后面
