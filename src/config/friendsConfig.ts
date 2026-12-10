@@ -790,6 +790,28 @@ export const friendsConfig: FriendLink[] = [
 		weight: 33,
 		enabled: true,
 	},
+	{
+		title: "氵工的博客",
+		imgurl: "https://www.729dhs.site/img/avatar.webp",
+		cover: "https://tu.520781.xyz/file/youlian/www.729dhs.site.png",
+		desc: "单片机开发、Linux、机器人与嵌入式项目的学习笔记与实践记录",
+		siteurl: "https://www.729dhs.site",
+		rss: "https://www.729dhs.site/rss.xml",
+		tags: ["Blog"],
+		weight: 32,
+		enabled: true,
+	},
+	{
+		title: "DcElysion",
+		imgurl: "https://blog.dcelysion.cn/avatar.jpg",
+		cover: "https://tu.520781.xyz/file/youlian/blog.dcelysion.cn.png",
+		desc: "唯有那份炫目，未曾忘却",
+		siteurl: "https://blog.dcelysion.cn/",
+		rss: "https://blog.dcelysion.cn/rss.xml",
+		tags: ["Blog"],
+		weight: 31,
+		enabled: true,
+	},
 ];
 
 // 获取启用的友链并进行排序
