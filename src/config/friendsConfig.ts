@@ -812,6 +812,17 @@ export const friendsConfig: FriendLink[] = [
 		weight: 31,
 		enabled: true,
 	},
+	{
+		title: "户目怀南",
+		imgurl: "https://blog.lernuo.tech/favicon/len-72.png",
+		cover: "https://tu.520781.xyz/file/youlian/blog.lernuo.tech.png",
+		desc: "记录一些迟早会忘的事。",
+		siteurl: "https://blog.lernuo.tech",
+		rss: "https://blog.lernuo.tech/rss.xml",
+		tags: ["Blog"],
+		weight: 30,
+		enabled: true,
+	},
 ];
 
 // 获取启用的友链并进行排序
